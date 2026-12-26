@@ -1,3 +1,7 @@
+cd .\new_agent
+python -m uvicorn ui.dashboard:app --host 127.0.0.1 --port 8000
+
+
 ## Step 4B: Start from PowerShell instead (optional)
 Use this if you prefer typing commands, or if `2_START_TOOL.bat` doesn't work for you.
 

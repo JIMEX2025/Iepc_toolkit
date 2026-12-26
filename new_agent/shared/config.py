@@ -12,7 +12,7 @@ try:  # .env is optional (Render sets real environment variables instead)
 except Exception:  # pragma: no cover
     pass
 
-DEFAULT_SERVICE_URL = "https://reply-inbox-agent.onrender.com"
+DEFAULT_SERVICE_URL = "https://iepc-toolkit.onrender.com"
 
 
 def get(name: str, default: str = "") -> str:

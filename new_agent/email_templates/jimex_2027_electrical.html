@@ -38,6 +38,8 @@ table { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;
   }
   u + #body a { color: inherit; text-decoration: none; }
   .wrapper { width: 100%; max-width: 600px; }
+  /* Opened from the "View it in your browser" link (#web): hide that line */
+  #web:target ~ table .vib { display: none !important; }
 
   /* Phones and small tablets */
   @media screen and (max-width: 620px) {
@@ -73,6 +75,8 @@ table { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;
 </head>
 <body id="body" style="margin:0;padding:0;background-color:#f4f4f4;">
 
+<a id="web" name="web"></a>
+
 <!-- Preheader -->
 <div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;overflow:hidden;mso-hide:all;">
 Exhibit at JIMEX 2027, Amman, June 14-17 - meet 25,000+ visitors from 11 Arab countries.
@@ -89,9 +93,9 @@ Exhibit at JIMEX 2027, Amman, June 14-17 - meet 25,000+ visitors from 11 Arab co
 <table role="presentation" class="wrapper" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#ffffff" style="width:100%;max-width:600px;background-color:#ffffff;">
 
   <!-- view-in-browser:start -->
-  <tr>
+  <tr class="vib">
     <td align="center" style="padding:6px 16px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#666666;text-align:center;">
-      Trouble seeing this email? <a href="{{ mirror }}" style="color:#1a365d;">View it in your browser</a>
+      Trouble seeing this email? <a href="https://iepcindia.org/jimex-2027.html#web" target="_blank" rel="noopener noreferrer" style="color:#1a365d;">View it in your browser</a>
     </td>
   </tr>
   <!-- view-in-browser:end -->
@@ -200,8 +204,8 @@ Exhibit at JIMEX 2027, Amman, June 14-17 - meet 25,000+ visitors from 11 Arab co
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 10px 0;">
         <tr>
           <td bgcolor="#f7fafc" style="background-color:#f7fafc;padding:8px 12px;border-radius:4px;font-family:Arial,Helvetica,sans-serif;color:#333333;">
-            <p style="margin:0 0 6px 0;font-size:15px;line-height:21px;color:#000000;font-weight:bold;text-align:justify;"><span style="color:#1a365d;">Exhibiting countries:</span> Saudi Arabia • UAE • Iraq • Lebanon • Egypt • Kuwait • Oman • Bahrain • and more</p>
-            <p style="margin:0;font-size:15px;line-height:21px;color:#333333;"><strong style="color:#1a365d;">Contact:</strong> info@iepcindia.in &nbsp;|&nbsp; +91 98123 90009</p>
+            <p style="margin:0 0 6px 0;font-size:15px;line-height:21px;color:#000000;font-weight:bold;text-align:left;"><span style="color:#1a365d;">Exhibiting countries:</span> Saudi Arabia • UAE • Iraq • Lebanon • Egypt • Kuwait • Oman • Bahrain • and more</p>
+            <p style="margin:0;font-size:15px;line-height:21px;color:#333333;"><strong style="color:#1a365d;">Contact:</strong> <a href="mailto:info@iepcindia.in" style="color:#333333;text-decoration:none;">info@iepcindia.in</a> &nbsp;|&nbsp; <a href="tel:+919812390009" style="color:#333333;text-decoration:none;white-space:nowrap;">+91 98123 90009</a></p>
           </td>
         </tr>
       </table>
@@ -212,11 +216,15 @@ Exhibit at JIMEX 2027, Amman, June 14-17 - meet 25,000+ visitors from 11 Arab co
   <!-- Footer -->
   <tr>
     <td class="pad" bgcolor="#1a365d" align="center" style="background-color:#1a365d;padding:8px 12px;text-align:center;font-family:Arial,Helvetica,sans-serif;color:#FFF8F0;">
+      <!-- email-footer:start -->
       <p style="margin:0 0 3px 0;font-size:11px;line-height:16px;color:#FFF8F0;">You received this email because you are on the contact list of IEPCINDIA, Delhi, India.</p>
+      <!-- email-footer:end -->
       <p style="margin:0;font-size:11px;line-height:16px;color:#FFF8F0;">
         © JIMEX2027 | All Rights Reserved |
+        <!-- email-links:start -->
         <a href="mailto:info@iepcindia.in?subject=Unsubscribe" target="_blank" rel="noopener noreferrer" title="Unsubscribe from JIMEX 2027 emails" style="color:#FFF8F0;text-decoration:underline;">Unsubscribe</a> |
         <a href="mailto:info@iepcindia.in?subject=Manage%20Preferences" title="Update email preferences" style="color:#FFF8F0;text-decoration:underline;">Manage Preferences</a> |
+        <!-- email-links:end -->
         <a href="https://r.mail.iepcin.com/tr/cl/_ijA6b0kYLzWuQGOxPRMLI-bTzcgUxYTXNMSITXQ7LpZ9Y2eMuD8GKRp-qntlE-EOeBQaLKmosvjnVp4cl-NR2zM_QqoowWolKCn4uplxKFDiKfVboitgOeRckxmEPQ1laL6wobSdnfFdgUiJnLaVvLOOpSycxqc9XMJ1oapk_wFf3d8EPEMBG3WktgMGiiBnk7YRGFsVgtxHEH91LyY3SbTwx1Tc5UD4oagxCO_gMiWuyvEjOs6K4d65-waEDZdIwJq9jcXfTo" target="_blank" rel="noopener noreferrer" title="Privacy Policy" style="color:#FFF8F0;text-decoration:underline;">Privacy Policy</a>
       </p>
     </td>
